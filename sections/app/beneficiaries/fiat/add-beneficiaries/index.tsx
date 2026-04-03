@@ -1,0 +1,1 @@
+export { default as AddBeneficiaries } from "./add-beneficiaries-stepper-ui";

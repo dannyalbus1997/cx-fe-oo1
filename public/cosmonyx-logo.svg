@@ -1,0 +1,12 @@
+<svg width="120" height="40" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- Interlocking circles icon -->
+  <g>
+    <!-- Left circle -->
+    <circle cx="15" cy="15" r="8" fill="none" stroke="black" stroke-width="2"/>
+    <!-- Right circle -->
+    <circle cx="25" cy="15" r="8" fill="none" stroke="black" stroke-width="2"/>
+  </g>
+  <!-- cosmonyx text -->
+  <text x="35" y="20" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="black">cosmonyx</text>
+</svg>
+

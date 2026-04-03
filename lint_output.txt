@@ -1,0 +1,540 @@
+
+> cosmonyx-fe@0.1.0 lint
+> eslint
+
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\assets\common\view-transparent-icon.tsx
+  5:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\assets\setting\group-Icon.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `group-icon.tsx`  unicorn/filename-case
+  1:1  error  Imports "SvgIconProps" are only used as type                  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\assets\setting\person-edit-icon.tsx
+  1:1  error  Imports "SvgIconProps" are only used as type  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\hoc\with-auth-initializer.tsx
+  45:6  warning  React Hook useCallback has missing dependencies: 'accessToken', 'dispatch', 'mutation', 'refreshToken', and 'userId'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\images\Calendar12.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `calendar12.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\images\Calendar3.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `calendar3.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\images\Calendar6.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `calendar6.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\images\CalendarAlt.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `calendar-alt.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\images\CalendarExchange.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `calendar-exchange.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\scripts\rename-to-kebab-case.js
+    9:12  error    A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+   10:14  error    A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  139:5   warning  Unexpected console statement             no-console
+  144:5   warning  Unexpected console statement             no-console
+  147:3   warning  Unexpected console statement             no-console
+  153:5   warning  Unexpected console statement             no-console
+  157:3   warning  Unexpected console statement             no-console
+  195:7   warning  Unexpected console statement             no-console
+  200:5   warning  Unexpected console statement             no-console
+  204:7   warning  Unexpected console statement             no-console
+  206:5   warning  Unexpected console statement             no-console
+  210:3   warning  Unexpected console statement             no-console
+  225:9   warning  Unexpected console statement             no-console
+  232:7   warning  Unexpected console statement             no-console
+  253:11  warning  Unexpected console statement             no-console
+  258:7   warning  Unexpected console statement             no-console
+  262:3   warning  Unexpected console statement             no-console
+  263:3   warning  Unexpected console statement             no-console
+  266:5   warning  Unexpected console statement             no-console
+  268:7   warning  Unexpected console statement             no-console
+  271:7   warning  Unexpected console statement             no-console
+  275:3   warning  Unexpected console statement             no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\crypto\account-creation-request-modal\approved-account-creation-request-modal.tsx
+  10:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\crypto\account-creation-request-modal\pending-account-creation-request-modal.tsx
+  11:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\crypto\account-creation-request-modal\rejected-account-creation-request-modal.tsx
+  10:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\crypto\crypto-accounts-table-actions\crypto-accounts-filter.tsx
+  14:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\crypto\hooks\use-crypto-accounts-table.tsx
+  5:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\crypto\tabs\all-crypto-accounts-table\all-crypto-accounts-table.tsx
+  49:5  warning  Unexpected console statement  no-console
+  54:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\crypto\tabs\pending-crypto-table\pending-crypto-table.tsx
+  44:5  warning  Unexpected console statement  no-console
+  49:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\fiat\account-creation-request-modal\approved-account-creation-request-modal.tsx
+  10:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\fiat\account-creation-request-modal\pending-account-creation-request-modal.tsx
+  11:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\fiat\account-creation-request-modal\rejected-account-creation-request-modal.tsx
+  10:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\fiat\fiat-accounts-table-actions\fiat-accounts-filter.tsx
+  14:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\fiat\tabs\all-fiat-accounts-table\all-fiat-accounts-table.tsx
+  49:5  warning  Unexpected console statement  no-console
+  54:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\account-and-wallet-requests\fiat\tabs\pending-fiat-accounts-table\pending-fiat-accounts-table.tsx
+  44:5  warning  Unexpected console statement  no-console
+  49:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\Tabs\active-accounts-table\use-active-accounts-table.tsx
+  73:5  warning  Unexpected console statement  no-console
+  81:5  warning  Unexpected console statement  no-console
+  85:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\Tabs\all-accounts-table\all-accounts-table.data.tsx
+  66:12  warning  'error' is defined but never used  no-unused-vars
+  66:12  error    'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\Tabs\all-accounts-table\all-accounts-table.tsx
+  33:9  warning  'handleOpenModal' is assigned a value but never used  no-unused-vars
+  33:9  error    'handleOpenModal' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\Tabs\all-accounts-table\use-all-accounts-table.tsx
+  53:5  warning  Unexpected console statement  no-console
+  57:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\Tabs\blocked-table\blocked-table.data.tsx
+  2:10  warning  'BlockedTableDataItem' is defined but never used  no-unused-vars
+  2:10  error    'BlockedTableDataItem' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\Tabs\blocked-table\blocked-table.tsx
+  7:3  warning  'DropdownButton' is defined but never used  no-unused-vars
+  7:3  error    'DropdownButton' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\Tabs\blocked-table\use-blocked-table.tsx
+  58:5  warning  Unexpected console statement  no-console
+  62:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\Tabs\freezing-order-table\use-freezing-order-table.tsx
+  56:5  warning  Unexpected console statement  no-console
+  60:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\Tabs\off-boarded-table\use-off-boarded-table-table.tsx
+  56:5  warning  Unexpected console statement  no-console
+  60:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\Tabs\under-review-table\use-under-review-table.tsx
+  55:5  warning  Unexpected console statement  no-console
+  59:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\accounts-cards\use-accounts-card.tsx
+  15:11  warning  'CardData' is defined but never used  no-unused-vars
+  15:11  error    'CardData' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\accounts-chart\use-accounts-chart.tsx
+  52:14  warning  'year' is assigned a value but never used  no-unused-vars
+  52:14  error    'year' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\accounts-table-actions\accounts-download-dropdown.tsx
+  36:14  warning  'error' is defined but never used  no-unused-vars
+  36:14  error    'error' is defined but never used  @typescript-eslint/no-unused-vars
+  60:14  warning  'error' is defined but never used  no-unused-vars
+  60:14  error    'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\accounts-table-actions\accounts-filter.tsx
+  28:9  warning  'theme' is assigned a value but never used               no-unused-vars
+  28:9  error    'theme' is assigned a value but never used               @typescript-eslint/no-unused-vars
+  50:9  warning  'partnerBankOptions' is assigned a value but never used  no-unused-vars
+  50:9  error    'partnerBankOptions' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\accounts\accounts-table-actions\add-company-owner.tsx
+  33:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\Acc-details\detail\tabs\credit\credit.tsx
+  68:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\Acc-details\detail\tabs\debit\debit.tsx
+  40:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\Acc-details\detail\tabs\download-statement\download-statement.tsx
+  28:7  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\Acc-details\detail\tabs\transaction-fees\transaction-fees.tsx
+  34:11  error  An empty interface declaration allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowInterfaces' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\cases\documents\index.tsx
+  88:11  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\cases\notes\index.tsx
+  88:11  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\account-accordions\AccountAccordionsCard.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `account-accordions-card.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\account-accordions\account-fees\AccountFees.tsx
+  1:1   error    Filename is not in kebab case. Rename it to `account-fees.tsx`  unicorn/filename-case
+  4:10  warning  'Box' is defined but never used                                 no-unused-vars
+  4:10  error    'Box' is defined but never used                                 @typescript-eslint/no-unused-vars
+  4:15  warning  'Typography' is defined but never used                          no-unused-vars
+  4:15  error    'Typography' is defined but never used                          @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\account-accordions\account-fees\Tabs\aed-transfer\AedTransfer.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `aed-transfer.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\account-accordions\account-fees\Tabs\chaps-intl\ChapsIntl.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `chaps-intl.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\account-accordions\account-fees\Tabs\faster-payments\FasterPyment.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `faster-pyment.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\account-accordions\account-fees\Tabs\sepa\Sepa.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `sepa.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\account-accordions\account-fees\Tabs\swift\Swift.tsx
+    1:1   error    Filename is not in kebab case. Rename it to `swift.tsx`  unicorn/filename-case
+    8:3   warning  'Grid2' is defined but never used                        no-unused-vars
+    8:3   error    'Grid2' is defined but never used                        @typescript-eslint/no-unused-vars
+    9:3   warning  'Typography' is defined but never used                   no-unused-vars
+    9:3   error    'Typography' is defined but never used                   @typescript-eslint/no-unused-vars
+   10:3   warning  'Divider' is defined but never used                      no-unused-vars
+   10:3   error    'Divider' is defined but never used                      @typescript-eslint/no-unused-vars
+   17:3   warning  'PlusIcon' is defined but never used                     no-unused-vars
+   17:3   error    'PlusIcon' is defined but never used                     @typescript-eslint/no-unused-vars
+   18:3   warning  'CommonDivider' is defined but never used                no-unused-vars
+   18:3   error    'CommonDivider' is defined but never used                @typescript-eslint/no-unused-vars
+   20:10  warning  'FormProvider' is defined but never used                 no-unused-vars
+   20:10  error    'FormProvider' is defined but never used                 @typescript-eslint/no-unused-vars
+   20:24  warning  'RHFTextField' is defined but never used                 no-unused-vars
+   20:24  error    'RHFTextField' is defined but never used                 @typescript-eslint/no-unused-vars
+   21:10  warning  'useForm' is defined but never used                      no-unused-vars
+   21:10  error    'useForm' is defined but never used                      @typescript-eslint/no-unused-vars
+   91:17  warning  Unexpected console statement                             no-console
+  100:17  warning  Unexpected console statement                             no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\account-accordions\account-fees\Tabs\swift\swift-form\SwiftForm.tsx
+   1:1   error    Filename is not in kebab case. Rename it to `swift-form.tsx`  unicorn/filename-case
+   1:10  warning  'yupResolver' is defined but never used                       no-unused-vars
+   1:10  error    'yupResolver' is defined but never used                       @typescript-eslint/no-unused-vars
+  33:9   warning  'onSubmit' is assigned a value but never used                 no-unused-vars
+  33:9   error    'onSubmit' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+  34:5   warning  Unexpected console statement                                  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\account-accordions\account-information\AccountInformation.tsx
+   1:1   error    Filename is not in kebab case. Rename it to `account-information.tsx`  unicorn/filename-case
+  28:11  warning  'watch' is assigned a value but never used                             no-unused-vars
+  28:11  error    'watch' is assigned a value but never used                             @typescript-eslint/no-unused-vars
+  28:18  warning  'setValue' is assigned a value but never used                          no-unused-vars
+  28:18  error    'setValue' is assigned a value but never used                          @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\account-accordions\account-manager\AccountManager.tsx
+   1:1   error    Filename is not in kebab case. Rename it to `account-manager.tsx`  unicorn/filename-case
+   7:3   warning  'Stack' is defined but never used                                  no-unused-vars
+   7:3   error    'Stack' is defined but never used                                  @typescript-eslint/no-unused-vars
+   8:3   warning  'Grid2' is defined but never used                                  no-unused-vars
+   8:3   error    'Grid2' is defined but never used                                  @typescript-eslint/no-unused-vars
+   9:3   warning  'Chip' is defined but never used                                   no-unused-vars
+   9:3   error    'Chip' is defined but never used                                   @typescript-eslint/no-unused-vars
+  26:27  warning  'setAccountManagers' is assigned a value but never used            no-unused-vars
+  26:27  error    'setAccountManagers' is assigned a value but never used            @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\account-accordions\email-notifications\EmailNotifications.tsx
+  1:1   error    Filename is not in kebab case. Rename it to `email-notifications.tsx`  unicorn/filename-case
+  4:22  warning  'Typography' is defined but never used                                 no-unused-vars
+  4:22  error    'Typography' is defined but never used                                 @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\activity-log\ActivityLogCard.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `activity-log-card.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\company-info\CompanyInfoCard.tsx
+   1:1   error    Filename is not in kebab case. Rename it to `company-info-card.tsx`  unicorn/filename-case
+   3:17  warning  'useState' is defined but never used                                 no-unused-vars
+   3:17  error    'useState' is defined but never used                                 @typescript-eslint/no-unused-vars
+   8:3   warning  'FormControl' is defined but never used                              no-unused-vars
+   8:3   error    'FormControl' is defined but never used                              @typescript-eslint/no-unused-vars
+   9:3   warning  'Select' is defined but never used                                   no-unused-vars
+   9:3   error    'Select' is defined but never used                                   @typescript-eslint/no-unused-vars
+  10:3   warning  'MenuItem' is defined but never used                                 no-unused-vars
+  10:3   error    'MenuItem' is defined but never used                                 @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\monthly-transactions\MonthlyTransactionsCard.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `monthly-transactions-card.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\notes\NotesCard.tsx
+  1:1  error    Filename is not in kebab case. Rename it to `notes-card.tsx`  unicorn/filename-case
+  8:8  warning  'VisibilityOutlinedIcon' is defined but never used            no-unused-vars
+  8:8  error    'VisibilityOutlinedIcon' is defined but never used            @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\team-member\TeamMemberCard.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `team-member-card.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\team-member\invite-team-member-modal\InviteTeamMemberModal.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `invite-team-member-modal.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\team-member\invite-team-member-modal\useInviteTeamMemberModal.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `use-invite-team-member-modal.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\components\transactions\TransactionsCard.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `transactions-card.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\home\homeTab.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `home-tab.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\invoices\Invoices.data.tsx
+    1:1   error    Filename is not in kebab case. Rename it to `invoices.data.tsx`  unicorn/filename-case
+  169:19  warning  Unexpected console statement                                     no-console
+  224:21  warning  Unexpected console statement                                     no-console
+  241:21  warning  Unexpected console statement                                     no-console
+  258:21  warning  Unexpected console statement                                     no-console
+  275:21  warning  Unexpected console statement                                     no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\invoices\Invoices.tsx
+   1:1   error    Filename is not in kebab case. Rename it to `invoices.tsx`  unicorn/filename-case
+  38:5   warning  Unexpected console statement                                no-console
+  42:28  warning  'invoiceNumber' is defined but never used                   no-unused-vars
+  42:28  error    'invoiceNumber' is defined but never used                   @typescript-eslint/no-unused-vars
+  46:30  warning  'invoiceNumber' is defined but never used                   no-unused-vars
+  46:30  error    'invoiceNumber' is defined but never used                   @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\invoices\MarkAsPaidModal.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `mark-as-paid-modal.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\invoices\invoicesView\InvoicesView.data.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `invoices-view.data.tsx`      unicorn/filename-case
+  2:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\invoices\invoicesView\InvoicesView.tsx
+    1:1   error    Filename is not in kebab case. Rename it to `invoices-view.tsx`                                                                                                                                                                                                                          unicorn/filename-case
+  361:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\invoices\useInvoices.tsx
+   1:1  error    Filename is not in kebab case. Rename it to `use-invoices.tsx`  unicorn/filename-case
+  11:5  warning  Unexpected console statement                                    no-console
+  15:5  warning  Unexpected console statement                                    no-console
+  19:5  warning  Unexpected console statement                                    no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\application-review\hooks\useAddBeneficiary.tsx
+    1:1  error    Filename is not in kebab case. Rename it to `use-add-beneficiary.tsx`  unicorn/filename-case
+  109:5  warning  Unexpected console statement                                           no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\application-review\tabs\company-information\company-information-tab.tsx
+  14:3  warning  'regulatoryAuthorityOptions' is defined but never used  no-unused-vars
+  14:3  error    'regulatoryAuthorityOptions' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\check-list\useChecklist.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `use-checklist.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\verification\cosmonyx\cosmonyx-documents.data.tsx
+  7:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\verification\cosmonyx\useCosmonyxDocuments.tsx
+    1:1   error    Filename is not in kebab case. Rename it to `use-cosmonyx-documents.tsx`  unicorn/filename-case
+    4:1   error    All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+  110:7   warning  Unexpected console statement                                              no-console
+  193:14  warning  'error' is defined but never used                                         no-unused-vars
+  193:14  error    'error' is defined but never used                                         @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\verification\sumsub\identity\identity-documents.data.tsx
+  6:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\verification\sumsub\identity\useIdentityDocuments.tsx
+   1:1  error    Filename is not in kebab case. Rename it to `use-identity-documents.tsx`                                                                                                                                                 unicorn/filename-case
+  23:9  warning  The 'allIdentityDocuments' logical expression could make the dependencies of useMemo Hook (at line 36) change on every render. To fix this, wrap the initialization of 'allIdentityDocuments' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\verification\sumsub\other\other-documents.data.tsx
+  6:1  error  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\verification\sumsub\other\other-documents.tsx
+   5:3   warning  'RHFTextField' is defined but never used           no-unused-vars
+   5:3   error    'RHFTextField' is defined but never used           @typescript-eslint/no-unused-vars
+   6:3   warning  'RhfDatePicker' is defined but never used          no-unused-vars
+   6:3   error    'RhfDatePicker' is defined but never used          @typescript-eslint/no-unused-vars
+   7:3   warning  'FormProvider' is defined but never used           no-unused-vars
+   7:3   error    'FormProvider' is defined but never used           @typescript-eslint/no-unused-vars
+  13:10  warning  'GLOBAL_BASE_IMAGE_URL' is defined but never used  no-unused-vars
+  13:10  error    'GLOBAL_BASE_IMAGE_URL' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\verification\sumsub\other\useOtherDocuments.tsx
+  1:1   error    Filename is not in kebab case. Rename it to `use-other-documents.tsx`  unicorn/filename-case
+  4:10  warning  'generateDate' is defined but never used                               no-unused-vars
+  4:10  error    'generateDate' is defined but never used                               @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\verification\sumsub\useSumsubDocuments.tsx
+   1:1   error    Filename is not in kebab case. Rename it to `use-sumsub-documents.tsx`                                        unicorn/filename-case
+  39:77  warning  React Hook useMemo has a missing dependency: 'tabIndexMap'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\verification\useVerification.tsx
+   1:1   error    Filename is not in kebab case. Rename it to `use-verification.tsx`                                            unicorn/filename-case
+  29:69  warning  React Hook useMemo has a missing dependency: 'tabIndexMap'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\verification\verification-history\VerificationHistory.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `verification-history.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\verification\verification-history\VerificationHistoryData.tsx
+   1:1   error    Filename is not in kebab case. Rename it to `verification-history-data.tsx`  unicorn/filename-case
+  47:12  warning  'error' is defined but never used                                            no-unused-vars
+  47:12  error    'error' is defined but never used                                            @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\Tabs\kyc-kyb\Tabs\verification\verification-history\useVerificationHistory.tsx
+   1:1  error    Filename is not in kebab case. Rename it to `use-verification-history.tsx`                                                                                                                           unicorn/filename-case
+  20:9  warning  The 'allRecords' logical expression could make the dependencies of useMemo Hook (at line 29) change on every render. To fix this, wrap the initialization of 'allRecords' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\create-invoice\create-invoice.tsx
+   6:8  warning  'KeyboardArrowDownIcon' is defined but never used     no-unused-vars
+   6:8  error    'KeyboardArrowDownIcon' is defined but never used     @typescript-eslint/no-unused-vars
+  10:3  warning  'RhfSelect' is defined but never used                 no-unused-vars
+  10:3  error    'RhfSelect' is defined but never used                 @typescript-eslint/no-unused-vars
+  38:5  warning  'handleEmailBlur' is assigned a value but never used  no-unused-vars
+  38:5  error    'handleEmailBlur' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\client-details\create-invoice\use-create-invoice.tsx
+   74:9  warning  'clientEmail' is assigned a value but never used  no-unused-vars
+   74:9  error    'clientEmail' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  116:9  warning  Unexpected console statement                      no-console
+  119:9  warning  Unexpected console statement                      no-console
+  128:7  warning  Unexpected console statement                      no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\crypto-exchange\use-crypto-exchange.tsx
+  145:21  warning  '_data' is defined but never used  no-unused-vars
+  145:21  error    '_data' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\currency-exchange\use-currency-exchange.tsx
+   3:1   error    All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+  84:42  warning  'data' is defined but never used                                          no-unused-vars
+  84:42  error    'data' is defined but never used                                          @typescript-eslint/no-unused-vars
+  94:5   warning  Unexpected console statement                                              no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\company-owner\business-accounts\BusinessAccounts.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `business-accounts.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\company-owner\current-onboarding-statusbreakdown\CurrentOnboardingStatusBreakdown.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `current-onboarding-status-breakdown.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\company-owner\dashboard-header\DashboardHeader.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `dashboard-header.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\company-owner\info-month-card\InfoMonthCard.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `info-month-card.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\company-owner\info-month-card\InfoMonthCardData.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `info-month-card-data.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\company-owner\live-fx-rates\LiveFXRates.tsx
+   1:1  error    Filename is not in kebab case. Rename it to `live-fx-rates.tsx`  unicorn/filename-case
+  26:9  warning  'typography' is assigned a value but never used                  no-unused-vars
+  26:9  error    'typography' is assigned a value but never used                  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\company-owner\transaction-volume\TransactionVolume.interface.ts
+  1:1  error  Filename is not in kebab case. Rename it to `transaction-volume.interface.ts`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\company-owner\transaction-volume\TransactionVolumeData.ts
+    1:1   error    Filename is not in kebab case. Rename it to `transaction-volume-data.ts`  unicorn/filename-case
+    1:1   error    All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+  120:24  warning  'seriesIndex' is defined but never used                                   no-unused-vars
+  120:24  error    'seriesIndex' is defined but never used                                   @typescript-eslint/no-unused-vars
+  120:53  warning  'w' is defined but never used                                             no-unused-vars
+  120:53  error    'w' is defined but never used                                             @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\company-owner\transaction-volume\use-transaction-volume.tsx
+  16:9  warning  The 'extendedCurrencyData' object makes the dependencies of useMemo Hook (at line 171) change on every render. Move it inside the useMemo callback. Alternatively, wrap the initialization of 'extendedCurrencyData' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\business-accounts\BusinessAccounts.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `business-accounts.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\current-onboarding-statusbreakdown\CurrentOnboardingStatusBreakdown.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `current-onboarding-status-breakdown.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\dashboard-header\DashboardHeader.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `dashboard-header.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\info-month-card\InfoMonthCard.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `info-month-card.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\info-month-card\InfoMonthCardData.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `info-month-card-data.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\live-fx-rates\LiveFXRates.tsx
+   1:1  error    Filename is not in kebab case. Rename it to `live-fx-rates.tsx`  unicorn/filename-case
+  26:9  warning  'typography' is assigned a value but never used                  no-unused-vars
+  26:9  error    'typography' is assigned a value but never used                  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\quick-actions\QuickActions.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `quick-actions.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\recent-transactions\RecentTransactions.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `recent-transactions.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\team-activity\TeamActivity.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `team-activity.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\transaction-volume\TransactionVolume.interface.ts
+  1:1  error  Filename is not in kebab case. Rename it to `transaction-volume.interface.ts`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\transaction-volume\TransactionVolume.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `transaction-volume.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\transaction-volume\TransactionVolumeData.ts
+    1:1   error    Filename is not in kebab case. Rename it to `transaction-volume-data.ts`  unicorn/filename-case
+    1:1   error    All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+  120:24  warning  'seriesIndex' is defined but never used                                   no-unused-vars
+  120:24  error    'seriesIndex' is defined but never used                                   @typescript-eslint/no-unused-vars
+  120:53  warning  'w' is defined but never used                                             no-unused-vars
+  120:53  error    'w' is defined but never used                                             @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\dashboard\super-admin\transaction-volume\useTransactionVolume.tsx
+   1:1  error    Filename is not in kebab case. Rename it to `use-transaction-volume.tsx`                                                  unicorn/filename-case
+   2:1  error    All imports in the declaration are only used as types. Use `import type`                                                  @typescript-eslint/consistent-type-imports
+  82:6  warning  React Hook useMemo has missing dependencies: 'eurData' and 'gbpData'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\onboarding\onboarding-table-actions\onboarding-filter.tsx
+  160:6  warning  React Hook useEffect has missing dependencies: 'filterMethods' and 'transformAppliedFilters'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\settings\Tabs\admin-role\super-admin\super-admin-tab.tsx
+  16:5  warning  'searchQuery' is assigned a value but never used  no-unused-vars
+  16:5  error    'searchQuery' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\statements\generate-statements\use-generate-statements.tsx
+  32:9  warning  The 'formatCurrency' function makes the dependencies of useMemo Hook (at line 329) change on every render. To fix this, wrap the definition of 'formatCurrency' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\transactions\transaction-details\transaction-details-right-column\TransactionDetailsRightColumn.tsx
+  1:1  error  Filename is not in kebab case. Rename it to `transaction-details-right-column.tsx`  unicorn/filename-case
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\transactions\transactions.tsx
+  11:10  warning  'CryptoTable' is defined but never used                no-unused-vars
+  11:10  error    'CryptoTable' is defined but never used                @typescript-eslint/no-unused-vars
+  13:10  warning  'PendingTransactionCBTable' is defined but never used  no-unused-vars
+  13:10  error    'PendingTransactionCBTable' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\users-accounts\tabs\fiat\account-table\use-account-table.tsx
+  105:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\app\users-accounts\tabs\fiat\details\transaction-documents\transaction-documents.data.tsx
+  32:16  warning  'info' is defined but never used  no-unused-vars
+  32:16  error    'info' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\sections\auth\change-password\use-change-password.tsx
+  19:5  warning  Unexpected console statement  no-console
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\theme\create-options.ts
+  1:1  error  Imports "ThemeOptions" are only used as type  @typescript-eslint/consistent-type-imports
+
+C:\Users\Ashraf Khattak\Documents\COSMONYX-FE\COSMONYX-FE-001\theme\theme.ts
+  1:1  error  Imports "Theme" are only used as type  @typescript-eslint/consistent-type-imports
+
+✖ 287 problems (150 errors, 137 warnings)
+  23 errors and 0 warnings potentially fixable with the `--fix` option.
+

@@ -1,0 +1,17 @@
+import { SxProps } from "@mui/material";
+import { StaticImageData } from "next/image";
+import { ReactNode } from "react";
+
+export interface IApiErrorStateProps {
+  height?: string;
+  sx?: SxProps;
+  imageVisibility?: boolean;
+  src?: StaticImageData;
+  messageVisibility?: boolean;
+  message?: string | ReactNode;
+  children?: ReactNode;
+  buttonVisibility?: boolean;
+  buttonText?: string;
+  buttonClick?: () => void;
+  buttonProps?: any;
+}

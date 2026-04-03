@@ -1,0 +1,1 @@
+export { default as InfoMonthCard } from "./InfoMonthCard";

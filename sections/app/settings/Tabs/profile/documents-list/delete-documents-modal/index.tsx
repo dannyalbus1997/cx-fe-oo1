@@ -1,0 +1,1 @@
+export { default as DeleteDocumentsModal } from "./delete-document-modal";

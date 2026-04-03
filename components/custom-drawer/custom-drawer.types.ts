@@ -1,0 +1,41 @@
+import { TypographyProps, ButtonProps, SxProps, Theme } from "@mui/material";
+import { ReactNode } from "react";
+
+export interface CustomDrawerPropsI {
+  isDrawerOpen: boolean;
+  onClose?: () => void;
+  children: ReactNode;
+  title?: string | ReactNode;
+  okText?: string;
+  isOk?: boolean;
+  cancelText?: string;
+  footer?: boolean;
+  submitHandler?: () => void | Promise<void>;
+  footerActionText?: string;
+  footerResetIcon?: ReactNode;
+  onFooterActionSubmit?: () => void | Promise<void>;
+  showResetIcon?: boolean;
+  isCancel?: boolean;
+  isFooterFeature?: boolean;
+  isFooterFeatureText?: string;
+  isFooterFeatureHandler?: () => void | Promise<void>;
+  titleIcon?: ReactNode;
+  titleProps?: TypographyProps;
+  isLoading?: boolean;
+  headerIcon?: ReactNode;
+  isDisabled?: boolean;
+  cancelBtnHandler?: () => void;
+  variant?: ButtonProps["variant"];
+  disabledCancelBtn?: boolean;
+  isFooterFeatureDisabled?: boolean;
+  zIndex?: number;
+  isFooterSection?: boolean;
+  isCancelIcon?: boolean;
+  isNotificationIcon?: boolean;
+  handlerNotification?: () => void | Promise<void>;
+  handleSettingsClick?: () => void | Promise<void>;
+  isSettingsIcon?: boolean;
+  "data-testid"?: string;
+  ariaLabel?: string;
+  ariaDescribedBy?: string;
+}

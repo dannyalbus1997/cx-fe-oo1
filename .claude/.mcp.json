@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "figma": {
+      "type": "url",
+      "url": "https://figma.com/mcp",
+      "note": "Figma MCP — used for design-to-code workflow. Requires Figma auth."
+    }
+  }
+}

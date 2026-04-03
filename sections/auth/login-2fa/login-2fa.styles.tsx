@@ -1,0 +1,121 @@
+import { LoginBgImg } from "@root/images";
+
+export const login2FAStyles = {
+  mainPage: {
+    backgroundImage: `url(${LoginBgImg.src})`,
+    backgroundSize: "cover",
+    backgroundPosition: "center",
+    backgroundRepeat: "no-repeat",
+    height: "100vh",
+    width: "100%",
+    overflow: "auto",
+  },
+  leftColumn: {
+    backgroundColor: "white",
+    position: "relative",
+    borderRadius: "10px",
+    zIndex: 2,
+    display: "flex",
+    flexDirection: "column",
+    height: "100%",
+  },
+  formContainer: {
+    width: "100%",
+    margin: "auto",
+    maxWidth: "500px",
+    display: "flex",
+    flexDirection: "column",
+    justifyContent: "center",
+  },
+  formWrapper: {
+    width: "100%",
+    display: "flex",
+    flexDirection: "column",
+    position: "relative",
+    zIndex: 3,
+    flex: 1,
+  },
+  header: {
+    mb: 2,
+  },
+  iconContainer: {
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
+    flexDirection: "column",
+    textAlign: "center",
+    gap: 2,
+    mb: 4,
+  },
+  iconCircle: {
+    width: "120px",
+    height: "120px",
+    borderRadius: "50%",
+    border: "2px dashed",
+    borderColor: "grayscale.300",
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    mb: 1,
+  },
+  heading: {
+    fontWeight: 700,
+    fontSize: "28px",
+    color: "common.black",
+    mb: 1,
+  },
+  description: {
+    color: "text.secondary",
+    maxWidth: "400px",
+    lineHeight: 1.6,
+  },
+  resetButton: {
+    borderColor: "common.black",
+    color: "common.black",
+    padding: "12px",
+    fontWeight: 600,
+    textTransform: "none",
+    "&:hover": {
+      borderColor: "grey.900",
+      backgroundColor: "transparent",
+    },
+  },
+  verifyButton: {
+    backgroundColor: "common.black",
+    color: "white",
+    padding: "12px",
+    fontWeight: 600,
+    textTransform: "none",
+    "&:hover": {
+      backgroundColor: "grey.900",
+    },
+  },
+  helpText: {
+    color: "text.secondary",
+    fontSize: "0.875rem",
+    lineHeight: 1.5,
+  },
+  footer: {
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    mt: "auto",
+    pt: 2,
+    borderTop: "1px solid",
+    borderColor: "divider",
+    width: "100%",
+  },
+  copyright: {
+    color: "text.secondary",
+  },
+  footerLink: {
+    textDecoration: "none",
+    color: "text.secondary",
+    fontSize: "0.75rem",
+    "&:hover": {
+      textDecoration: "underline",
+      color: "primary.main",
+    },
+  },
+};
+

@@ -1,0 +1,10 @@
+export { default as HomeTab } from "./home/home-tab";
+export { default as KycKybTab } from "./kyc-kyb/kyc-kyb";
+export { default as AccountDetailsTab } from "./account-details/acc-details";
+export { default as EmailsTab } from "./emails/email";
+export { default as WalletsTab } from "./wallets/wallets";
+export { default as CasesTab } from "./cases/cases";
+export { default as TransactionDocumentsTab } from "./transaction-documents/transaction-documents";
+export { default as InvoicesTab } from "./invoices/Invoices";
+export { default as ReviewTab } from "./review/review";
+export { default as LogsTab } from "./logs/logs";

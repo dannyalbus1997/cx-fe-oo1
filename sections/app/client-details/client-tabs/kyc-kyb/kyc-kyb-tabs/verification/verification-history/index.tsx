@@ -1,0 +1,1 @@
+export { default as VerificationHistory } from "./VerificationHistory";

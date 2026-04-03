@@ -1,0 +1,113 @@
+export const styles = {
+  contentRoot: {
+    px: 0,
+    pb: 0,
+  },
+  dialogActionBox: {
+    display: "flex",
+    gap: 1.5,
+    justifyContent: "flex-end",
+    width: "100%",
+    flexWrap: "wrap",
+  },
+  scrollableBox: {
+    maxHeight: 600,
+    overflow: "auto",
+    border: "1px solid",
+    borderColor: "grayscale.200",
+    borderRadius: "8px",
+    p: 2,
+    mb: 2.5,
+    bgcolor: "#FFFFFF",
+    "&::-webkit-scrollbar": { width: 6 },
+    "&::-webkit-scrollbar-track": {
+      background: "grayscale.100",
+      borderRadius: 3,
+    },
+    "&::-webkit-scrollbar-thumb": {
+      background: "grayscale.300",
+      borderRadius: 3,
+    },
+  },
+  headerBox: {
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "center",
+    mb: 2,
+  },
+  logoIcon: {
+    mt: 4,
+    mb: 1.5,
+  },
+  agreementBodyTypography: {
+    whiteSpace: "pre-line",
+    lineHeight: 1.7,
+  },
+  agreementHeading: {
+    whiteSpace: "pre-line",
+    lineHeight: 1.6,
+    mt: 1.5,
+    mb: 0.5,
+  },
+  agreementSubHeading: {
+    whiteSpace: "pre-line",
+    lineHeight: 1.7,
+    mb: 0.5,
+  },
+  checkbox: {
+    color: "grayscale.400",
+    padding: "3px",
+    "& .MuiSvgIcon-root": { fontSize: 20 },
+    "&.Mui-checked": { color: "grayscale.700" },
+  },
+  formControlLabel: {
+    mb: 2.5,
+    alignItems: "flex-start",
+    "& .MuiFormControlLabel-label": { marginLeft: 1 },
+  },
+  annexTitle: {
+    textAlign: "center",
+    whiteSpace: "pre-line",
+    lineHeight: 1.6,
+    mt: 2,
+    mb: 1,
+  },
+  annexSectionHeading: {
+    fontWeight: 700,
+    color: "grayscale.900",
+    mb: 0.75,
+  },
+  pricingTable: {
+    width: "100%",
+    borderCollapse: "collapse",
+    border: "1px solid",
+    borderColor: "grayscale.900",
+    "& td": {
+      border: "1px solid",
+      borderColor: "grayscale.900",
+      px: 1.5,
+      py: 1.25,
+      verticalAlign: "middle",
+      "&:first-of-type": { textAlign: "left" },
+      "&:last-of-type": { textAlign: "left" },
+    },
+  },
+  annexDivider: {
+    border: "none",
+    borderTop: "1px solid",
+    borderColor: "grayscale.400",
+    my: 1.5,
+  },
+  acknowledgementParagraph: {
+    mt: 2,
+    mb: 1.5,
+    lineHeight: 1.6,
+  },
+  signatureBlock: {
+    mt: 2,
+    pt: 1.5,
+    borderTop: "1px solid",
+    borderColor: "grayscale.200",
+    "& > *": { display: "block", mb: 0.5 },
+  },
+};

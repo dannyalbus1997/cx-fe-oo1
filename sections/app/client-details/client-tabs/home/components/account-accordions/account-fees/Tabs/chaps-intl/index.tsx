@@ -1,0 +1,1 @@
+export { default as ChapsIntl } from "./chaps-intl";

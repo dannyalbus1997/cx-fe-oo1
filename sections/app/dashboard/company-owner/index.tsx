@@ -1,0 +1,1 @@
+export { default as CompanyOwnerDashboard } from "./dashboard";

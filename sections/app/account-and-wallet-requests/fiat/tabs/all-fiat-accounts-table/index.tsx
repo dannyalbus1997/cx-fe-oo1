@@ -1,0 +1,1 @@
+export { default as AllFiatAccountsTable } from "./all-fiat-accounts-table";
